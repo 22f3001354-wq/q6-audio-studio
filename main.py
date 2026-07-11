@@ -6,8 +6,8 @@ from fastapi.middleware.cors import CORSMiddleware
 import httpx
 
 # ======= FILL THESE TWO IN =======
-EMAIL = "your_email@ds.study.iitm.ac.in"
-AIPIPE_TOKEN = "PASTE_YOUR_AIPIPE_TOKEN"
+EMAIL = "22f3001354@ds.study.iitm.ac.in"
+AIPIPE_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjIyZjMwMDEzNTRAZHMuc3R1ZHkuaWl0bS5hYy5pbiIsImlhdCI6MTc4MzQzMzU3MiwiaXNzIjoiaHR0cHM6Ly9haXBpcGUub3JnIiwiYXVkIjoiYWlwaXBlLWFwaSIsImV4cCI6MTc4NDAzODM3Mn0.YzVup3eGOza-phZDTz3y8sTw2Pe8U4277jZGwlee-_8"
 # ==================================
 AIPIPE_BASE = "https://aipipe.org/openai/v1"
 
